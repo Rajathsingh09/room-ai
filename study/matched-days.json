@@ -1,0 +1,65 @@
+[
+  {
+    "silent_day": "2026-11-20",
+    "voice_day": "2026-11-27",
+    "matched_seconds": 16560.056920430696,
+    "silent_person_seconds": 4474.235502430608,
+    "silent_entries": 14,
+    "voice_person_seconds": 18792.9450872074,
+    "voice_entries": 82
+  },
+  {
+    "silent_day": "2026-11-14",
+    "voice_day": "2026-11-28",
+    "matched_seconds": 25115.749488104346,
+    "silent_person_seconds": 34749.232457641825,
+    "silent_entries": 130,
+    "voice_person_seconds": 68450.30387052012,
+    "voice_entries": 180
+  },
+  {
+    "silent_day": "2026-11-15",
+    "voice_day": "2026-11-29",
+    "matched_seconds": 15233.928993746667,
+    "silent_person_seconds": 40155.62406227229,
+    "silent_entries": 96,
+    "voice_person_seconds": 71120.18347127063,
+    "voice_entries": 199
+  },
+  {
+    "silent_day": "2026-11-17",
+    "voice_day": "2026-12-01",
+    "matched_seconds": 4855.020415281448,
+    "silent_person_seconds": 3713.1015993096,
+    "silent_entries": 15,
+    "voice_person_seconds": 0,
+    "voice_entries": 0
+  },
+  {
+    "silent_day": "2026-11-18",
+    "voice_day": "2026-12-02",
+    "matched_seconds": 18190.55936726833,
+    "silent_person_seconds": 34558.36594538121,
+    "silent_entries": 145,
+    "voice_person_seconds": 1471.1879918457075,
+    "voice_entries": 14
+  },
+  {
+    "silent_day": "2026-11-21",
+    "voice_day": "2026-12-05",
+    "matched_seconds": 28722.84252057276,
+    "silent_person_seconds": 38140.73095627267,
+    "silent_entries": 99,
+    "voice_person_seconds": 15768.095720176068,
+    "voice_entries": 72
+  },
+  {
+    "silent_day": "2026-11-22",
+    "voice_day": "2026-12-06",
+    "matched_seconds": 28710.954177733198,
+    "silent_person_seconds": 39243.13409837295,
+    "silent_entries": 106,
+    "voice_person_seconds": 46911.528140269125,
+    "voice_entries": 132
+  }
+]
